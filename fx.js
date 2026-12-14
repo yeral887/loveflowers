@@ -1,0 +1,11 @@
+(()=>{const r=Math.random,R=document.documentElement,C=['#f48fb1','#f2b705','#ffffff','#e8618c','#ffd1dc'];
+const fx=document.createElement('div');fx.id='fx';fx.innerHTML=Array.from({length:26},()=>`<i style="left:${r()*100}%;--s:${8+r()*10}px;--c:${C[Math.floor(r()*5)]};--d:${14+r()*18}s;--l:${-r()*30}s;--x:${(r()-.5)*220}px"></i>`).join('');document.body.prepend(fx);
+const pg=document.createElement('div');pg.id='pg';document.body.prepend(pg);
+addEventListener('scroll',()=>{pg.style.width=scrollY/(R.scrollHeight-innerHeight||1)*100+'%'},{passive:true});
+addEventListener('pointermove',e=>{R.style.setProperty('--mx',e.clientX+'px');R.style.setProperty('--my',e.clientY+'px')});
+const tl=()=>$$('.g>.glass').forEach(c=>{if(c._t)return;c._t=1;c.classList.add('tl');c.onpointermove=e=>{const b=c.getBoundingClientRect(),x=(e.clientX-b.left)/b.width-.5,y=(e.clientY-b.top)/b.height-.5;c.style.transform=`perspective(700px) rotateY(${x*10}deg) rotateX(${-y*10}deg) translateY(-4px)`};c.onpointerleave=()=>c.style.transform=''});window.tilt=tl;tl();
+const im=['guada2','lujo','primavera','otono2','pasion','letra','lujo2','lila','guada','otono','fucsia'],mk=a=>a.concat(a).map(n=>`<img src="assets/${n}.jpg" alt="Diseño floral ${n}" loading=lazy>`).join('').replace(/(<img[^>]*>)$/,'$1');
+const strip=mk(im).replace(/<img src="assets\/guada2.jpg"/g,'<img class=lo src="assets/logo.jpg" alt="Love Flowers"><img src="assets/guada2.jpg"');
+$('#m1').innerHTML=strip;
+const lb=$('#lb');$$('.mq img').forEach(i=>i.onclick=()=>{lb.innerHTML=`<img src="${i.src}" alt="${i.alt}" style="width:100%;max-height:80vh;object-fit:contain;border-radius:14px">`;lb.showModal()});lb.onclick=()=>lb.close();
+})();

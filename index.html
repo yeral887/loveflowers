@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Love Flowers · Diseño floral y envío a domicilio</title>
+<meta name="description" content="Diseño floral, ramos y arreglos con envío a domicilio en San Felipe del Progreso y Atlacomulco. Personaliza y reserva tu pedido en línea.">
+<link rel="icon" href="assets/logo.jpg">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600&family=Fraunces:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head><body>
+<div class="orb"></div><div class="orb b"></div>
+<nav class="nav glass" id="nv"><span class="lg"><img src="assets/logo.jpg" alt="">Love Flowers</span>
+<div class="lk"><a href="#catalogo">Catálogo</a><a href="#galeria">Galería</a><a href="#flores">Flores de hoy</a><a href="#pedir">Pedir</a><a href="admin.html">Admin</a></div>
+<span><button class="ib" id="tb" aria-label="Cambiar tema">◐</button> <button class="ib" id="mn" aria-label="Menú">☰</button></span></nav>
+
+<header class="hero"><div><img src="assets/logo.jpg" alt="Logo Love Flowers"><h1>Love Flowers</h1><p>Diseño floral hecho a tu medida. Envío a domicilio en San Felipe del Progreso, Atlacomulco y alrededores.</p><a class="btn" href="#pedir">Haz tu pedido</a> <a class="btn o" href="#catalogo">Ver diseños</a></div></header>
+
+<section class="w rv" id="catalogo"><h2>Nuestros diseños</h2><p class="mu">Toca uno para personalizarlo con tus flores, papel y banda.</p><div id="fc" style="margin:16px 0"></div><div class="g" id="cg"></div></section>
+
+<section class="rv" id="galeria" style="padding:50px 0"><div class="mq"><div id="m1"></div><div class="mqc"><b>LOVE FLOWERS</b></div></div></section>
+
+<section class="w rv" id="flores"><h2>Flores disponibles hoy</h2><p class="mu">Se actualiza con nuestro inventario. Las agotadas aparecen tachadas.</p><div id="fl" style="margin-top:14px"></div></section>
+
+<section class="w rv"><h2>Así de fácil</h2><div class="g" style="margin-top:18px"><div class="glass p"><span class="k">1</span><h3>Elige y personaliza</h3><p class="mu">Flores, papel, banda y detalles.</p></div><div class="glass p"><span class="k">2</span><h3>Escoge la entrega</h3><p class="mu">Fecha en calendario, hora y dirección.</p></div><div class="glass p"><span class="k">3</span><h3>Aparta con el 50%</h3><p class="mu">Transferencia, QR o efectivo.</p></div><div class="glass p"><span class="k">4</span><h3>Recibe tu diseño</h3><p class="mu">Seguimiento con tu folio.</p></div></div></section>
+
+<section class="w" id="pedir"><h2>Haz tu pedido</h2><p class="mu" style="margin-bottom:20px">Cuatro pasos y listo. Tu pedido queda apartado al pagar el anticipo del 50%.</p>
+<div class="glass p"><div class="bar"><i id="pr" style="width:25%"></i></div>
+<form id="f" novalidate>
+<div class="st on"><h3>1. Tu diseño</h3><span class="l">Diseño</span><div id="pd"></div><span class="l">Tamaño</span><div id="tam"></div><span class="l">Ocasión</span><div id="oca"></div><div id="od" class="qf"></div></div>
+<div class="st"><h3>2. Personalízalo</h3><span class="l">Flores (elige las que quieras; si no eliges, la florista decide)</span><div id="flr"></div><span class="l">Papel</span><div id="papel"></div><span class="l">Banda o listón</span><div id="banda"></div><span class="l">Extras</span><div id="ex"></div><label class="l" for="dedic">Dedicatoria</label><textarea id="dedic" name="dedic" rows="2" placeholder="Escribe el mensaje de la tarjeta"></textarea></div>
+<div class="st"><h3>3. Entrega</h3><span class="l">Dónde</span><div id="zona"></div><div id="dw"><label class="l" for="dir">Dirección</label><input id="dir" name="dir" autocomplete="street-address"><label class="l" for="ref">Referencias</label><input id="ref" name="ref" placeholder="Casa azul, junto a la tienda…"></div><span class="l">Fecha (en color, días con poca disponibilidad)</span><div id="cal" class="cc" style="margin:8px 0"></div><p>Fecha elegida: <b id="fs">ninguna</b></p><input type="hidden" name="fecha"><span class="l">Horario</span><div id="hor"></div></div>
+<div class="st"><h3>4. Tus datos y pago</h3><label class="l" for="nombre">Tu nombre</label><input id="nombre" name="nombre" autocomplete="name"><label class="l" for="tel">Teléfono / WhatsApp</label><input id="tel" name="tel" type="tel" autocomplete="tel"><span class="l">Pago del anticipo</span><div id="pago"></div><label class="ch" style="margin-top:14px"><input type="checkbox" name="ok"><span>Acepto pagar el 50% para apartar y el resto al recibir</span></label></div>
+<p class="er" id="er"></p>
+<div class="glass tot"><span>Total: <b id="tot" style="font-size:1.3rem;color:var(--ac2)"></b></span><span><button type="button" class="btn o s" id="bk">Atrás</button> <button type="button" class="btn s" id="nx">Siguiente</button></span></div>
+</form><div id="ok" hidden></div></div>
+<div class="glass p" style="margin-top:20px"><h3>Seguimiento de tu pedido</h3><div style="display:flex;gap:10px;margin-top:10px"><input id="cf" placeholder="Folio, ej. LF-1003"><button class="btn s" id="cb">Consultar</button></div><div id="cr" style="margin-top:12px"></div></div></section>
+
+<section class="w rv" id="faq" style="padding-top:0"><h2>Preguntas frecuentes</h2><div style="margin-top:16px"><details class="glass p"><summary>¿Hacen envíos?</summary><p class="mu">Sí, a domicilio en San Felipe del Progreso, Atlacomulco y alrededores.</p></details><details class="glass p"><summary>¿Cómo pido por mensaje?</summary><p class="mu">También por DM o WhatsApp. Aquí puedes dejar todo el pedido listo.</p></details><details class="glass p"><summary>¿Puedo pedir mi flor favorita?</summary><p class="mu">Sí, elige las flores disponibles en el paso 2.</p></details></div></section>
+<dialog id="lb" class="glass" style="max-width:800px"></dialog>
+<footer class="w" style="text-align:center;padding-top:10px"><p class="mu">Love Flowers · Diseño floral · Envíos en San Felipe del Progreso y Atlacomulco</p><p style="margin-top:12px"><a class="btn s" target="_blank" rel="noopener" href="https://wa.me/527220000000">Pedir por WhatsApp</a></p></footer>
+
+<script src="core.js"></script><script src="fx.js"></script>
+<script>
+const F=$('#f'),S=$$('.st'),I=inv(),P=CFG.prod;
+const ch=(n,a,t='radio',c=0)=>a.map((x,i)=>`<label class=ch><input type=${t} name=${n} value="${x[0]}" ${x[2]?'disabled':''} ${i==c&&t=='radio'?'checked':''}><span>${x[1]}</span></label>`).join('');
+$('#pd').innerHTML=P.map((p,i)=>`<label class=dc><input type=radio name=prod value=${p.id} ${i?'':'checked'}><span><img src="assets/${p.img}" alt="" loading=lazy>${p.n}<br>${money(p.p)}</span></label>`).join('');
+$('#tam').innerHTML=ch('tam',Object.entries(CFG.sizes).map(([k,v])=>[k,v[0]]),'radio',1);
+$('#oca').innerHTML=ch('oca',Object.keys(CFG.oca).map(x=>[x,x]));
+$('#flr').innerHTML=ch('fl',I.map(f=>[f.id,f.n,f.s<=0]),'checkbox');
+$('#papel').innerHTML=ch('papel',CFG.papel.map(x=>[x,x]));
+$('#banda').innerHTML=CFG.banda.map(([n,c],i)=>`<label class=ch><input type=radio name=banda value=${n} ${i?'':'checked'}><span><i class=dot style="background:${c}"></i>${n}</span></label>`).join('');
+$('#ex').innerHTML=ch('ex',Object.entries(CFG.ex).map(([k,e])=>[k,`${e[0]}${e[1]?' · '+money(e[1]):' · gratis'}`]),'checkbox');
+$('#zona').innerHTML=ch('zona',Object.entries(CFG.zonas).map(([k,v])=>[k,k+(v?' · '+money(v):' · gratis')]),'radio',1);
+$('#hor').innerHTML=ch('hor',CFG.hor.map((t,i)=>[i,t]));
+$('#pago').innerHTML=ch('pago',['Transferencia','QR / pago en línea','Efectivo al recibir'].map(x=>[x,x]));
+$('#fc').innerHTML=['Todos',...new Set(P.map(p=>p.c))].map((c,i)=>`<label class=ch><input type=radio name=fcat value="${c}" ${i?'':'checked'}><span>${c}</span></label>`).join('');
+const rc=c=>{$('#cg').innerHTML=P.filter(p=>c=='Todos'||p.c==c).map(p=>`<article class="glass cd"><img src="assets/${p.img}" alt="${p.n}" loading=lazy><div class=p><h3>${p.n}</h3><p class=mu>${p.d}</p><div class=row><b class=pr>Desde ${money(p.p)}</b><button class="btn s" data-p=${p.id}>Pedir</button></div></div></article>`).join('');window.tilt&&tilt()};rc('Todos');
+$('#fc').onchange=e=>rc(e.target.value);
+$('#cg').onclick=e=>{const b=e.target.closest('[data-p]');if(!b)return;F.prod.value=b.dataset.p;go(1);$('#pedir').scrollIntoView({behavior:'smooth'})};
+$('#fl').innerHTML=I.map(f=>`<span class="fl${f.s<=0?' x':''}">${f.n}</span>`).join('');
+const od=()=>{const q=CFG.oca[F.oca.value];$('#od').innerHTML=`<label class=l for=dato>${q[0]}</label><input id=dato name=dato type=${q[1]}>`};od();
+let n=0;cal($('#cal'),occ(),s=>{F.fecha.value=s;$('#fs').textContent=fd(s)});
+const rd=()=>{const d=new FormData(F);return{prod:d.get('prod'),tam:d.get('tam'),ocasion:d.get('oca'),dato:(d.get('dato')||'').trim(),flores:d.getAll('fl'),papel:d.get('papel'),banda:d.get('banda'),extras:d.getAll('ex'),dedic:d.get('dedic').trim(),zona:d.get('zona'),fecha:d.get('fecha'),hor:+d.get('hor'),dir:d.get('dir').trim(),ref:d.get('ref').trim(),nombre:d.get('nombre').trim(),tel:d.get('tel').trim(),pago:d.get('pago')}};
+const upd=()=>{const t=price(rd());$('#tot').textContent=money(t)+' · anticipo '+money(t/2);$('#dw').hidden=F.zona.value=='Recoger en tienda'};
+F.oninput=e=>{if(e.target.name=='oca')od();upd()};upd();
+const go=i=>{n=i;S.forEach((s,j)=>s.classList.toggle('on',j==n));$('#pr').style.width=(n+1)*25+'%';$('#bk').hidden=!n;$('#nx').textContent=n==3?'Enviar pedido':'Siguiente';$('#er').textContent=''};go(0);
+$('#bk').onclick=()=>go(n-1);
+$('#nx').onclick=()=>{const x=rd(),e=$('#er');
+if(n==2){if(!x.fecha)return e.textContent='Elige una fecha en el calendario.';if(x.zona!='Recoger en tienda'&&x.dir.length<5)return e.textContent='Escribe la dirección de entrega.'}
+if(n==3){if(x.nombre.length<3)return e.textContent='Escribe tu nombre.';if(!/^\d{10}$/.test(x.tel.replace(/\D/g,'')))return e.textContent='Escribe un teléfono de 10 dígitos.';if(!F.ok.checked)return e.textContent='Acepta las condiciones para continuar.';return send(x)}
+go(n+1)};
+function send(x){const D=orders();if(D.filter(r=>r.fecha==x.fecha&&r.est!='Cancelado').length>=CFG.cap){go(2);cal($('#cal'),occ(),s=>{F.fecha.value=s;$('#fs').textContent=fd(s)});return $('#er').textContent='Esa fecha se llenó. Elige otra.'}
+const r={...x,id:Date.now(),folio:'LF-'+(1000+Math.floor(Math.random()*9000)),pagado:0,est:'Recibido',creada:new Date().toISOString().slice(0,10),desc:false};r.total=price(r);D.push(r);sO(D);
+F.hidden=true;$('.bar').hidden=true;$('.tot').hidden=true;const o=$('#ok');o.hidden=false;
+o.innerHTML=`<h3>¡Pedido recibido!</h3><p class=mu>Folio <b style="color:var(--ac2)">${r.folio}</b> · ${CFG.prod.find(p=>p.id==r.prod).n} · ${fd(r.fecha)} · ${CFG.hor[r.hor]}</p><p style="margin:12px 0">Total <b>${money(r.total)}</b>. Anticipo del 50%: <b>${money(r.total/2)}</b>.</p><div class=g><div class="glass p"><b>Transferencia</b><p class=mu>${CFG.bank.b}<br>CLABE ${CFG.bank.clabe}<br>${CFG.bank.t}<br>Concepto: ${r.folio}</p></div><div class="glass p" style="text-align:center"><b>Tu pase QR</b><div id=qr style="display:inline-block;background:#fff;padding:8px;border-radius:10px;margin-top:8px"></div></div></div><p style="margin-top:16px"><a class=btn target=_blank rel=noopener href="https://wa.me/${CFG.tel}?text=${encodeURIComponent('Hola, mi folio es '+r.folio+'. Envío comprobante del anticipo.')}">Enviar comprobante por WhatsApp</a></p>`;
+if(window.QRCode)new QRCode($('#qr'),{text:`${r.folio}|${r.nombre}|${r.fecha}|${money(r.total/2)}`,width:130,height:130});o.scrollIntoView({behavior:'smooth'})}
+$('#cb').onclick=()=>{const r=orders().find(r=>r.folio==$('#cf').value.trim().toUpperCase()),c=$('#cr');
+if(!r)return c.textContent='No encontramos ese folio. Revisa que esté completo.';
+const i=CFG.est.indexOf(r.est);c.innerHTML=`<b>${r.folio}</b> · ${fd(r.fecha)} · ${r.est}<div class=trk>${CFG.est.map((e,j)=>`<span class="${j<i?'d':j==i?'c':''}">${e}</span>`).join('')}</div>Pagado ${money(r.pagado)} de ${money(r.total)}`};
+$('#mn').onclick=()=>$('#nv').classList.toggle('o');$$('.lk a').forEach(a=>a.onclick=()=>$('#nv').classList.remove('o'));
+</script></body></html>
